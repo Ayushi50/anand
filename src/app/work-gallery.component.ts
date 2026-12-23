@@ -26,15 +26,6 @@ const POSTS: Record<WorkType, PortfolioPost[]> = {
       coverClass: 'wide-cover'
     },
     {
-      title: 'Nepenthe',
-      category: 'Brand visual identity · 36 pages',
-      image: 'work/nepenthe-brand-identity-cover.png',
-      alt: 'Cover of the Nepenthe brand visual identity project',
-      description: 'A warm, atmospheric visual identity that pairs tactile materials with a calm candlelit mood.',
-      href: 'work/nepenthe-brand-identity.pdf',
-      coverClass: 'wide-cover'
-    },
-    {
       title: 'Brand Guidelines',
       category: 'Identity system · 29 pages',
       image: 'work/brand-guidelines-cover.png',
