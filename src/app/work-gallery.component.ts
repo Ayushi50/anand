@@ -17,6 +17,15 @@ interface PortfolioPost {
 const POSTS: Record<WorkType, PortfolioPost[]> = {
   '2d': [
     {
+      title: 'SVASTHAONE',
+      category: 'Brand and packaging · 12 pages',
+      image: 'work/svasthaone-brand-project-cover.png',
+      alt: 'Cover of the SVASTHAONE brand and packaging project',
+      description: 'A rooted whole-grain and everyday wellness identity spanning packaging, brand story, and visual systems.',
+      href: 'work/svasthaone-brand-project.pdf',
+      coverClass: 'wide-cover'
+    },
+    {
       title: 'Nepenthe',
       category: 'Brand visual identity · 36 pages',
       image: 'work/nepenthe-brand-identity-cover.png',
